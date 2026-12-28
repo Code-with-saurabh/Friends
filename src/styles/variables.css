@@ -1,0 +1,65 @@
+:root {
+  /* ---- surfaces ---- */
+  --ink: #14100d;
+  --ink-2: #1d1713;
+  --ink-3: #261e19;
+  --wine: #7c1d2e;
+  --wine-deep: #4c1018;
+  --wine-bright: #a82338;
+  --cream: #f3ead9;
+  --paper: #ece0c8;
+  --paper-2: #e0d1b2;
+
+  /* ---- accents ---- */
+  --mustard: #d8a13c;
+  --orange: #dd6b33;
+  --brown: #5f4430;
+  --sage: #7d8471;
+
+  /* ---- type colors ---- */
+  --text-dark: #17130f;
+  --text-dark-soft: #4a4038;
+  --text-light: #f3ead9;
+  --text-light-soft: rgba(243, 234, 217, 0.66);
+
+  /* ---- lines / overlays ---- */
+  --line-dark: rgba(23, 19, 15, 0.22);
+  --line-light: rgba(243, 234, 217, 0.24);
+  --overlay-wine: rgba(76, 16, 24, 0.55);
+  --overlay-ink: rgba(20, 16, 13, 0.62);
+  --hover-wine: rgba(124, 29, 46, 0.12);
+
+  /* ---- section themes ---- */
+  --bg-hero: var(--ink);
+  --bg-story: var(--cream);
+  --bg-crew: var(--wine-deep);
+  --bg-wall: var(--ink);
+  --bg-moments: var(--paper);
+  --bg-quotes: var(--wine);
+  --bg-exhibit: var(--cream);
+  --bg-finale: var(--ink);
+
+  /* ---- typography ---- */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-hand: "Caveat", cursive;
+  --font-type: "Special Elite", "Courier New", monospace;
+
+  /* ---- responsive type ---- */
+  --fs-hero: clamp(3rem, 11vw, 10.5rem);
+  --fs-h2: clamp(2.4rem, 7vw, 6.5rem);
+  --fs-h3: clamp(1.6rem, 3.4vw, 3rem);
+  --fs-body: clamp(0.95rem, 1.05vw, 1.125rem);
+  --fs-small: clamp(0.72rem, 0.8vw, 0.85rem);
+  --fs-caption: clamp(0.66rem, 0.72vw, 0.78rem);
+
+  /* ---- rhythm ---- */
+  --gap: clamp(1rem, 2.5vw, 2.5rem);
+  --pad-x: clamp(1.25rem, 5vw, 5.5rem);
+  --section-y: clamp(5rem, 12vh, 10rem);
+  --radius: 2px;
+
+  /* ---- motion ---- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.7, 0, 0.2, 1);
+}

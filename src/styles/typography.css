@@ -1,0 +1,124 @@
+/* ============ typography hierarchy ============ */
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.display-xl {
+  font-size: var(--fs-hero);
+}
+
+.display-lg {
+  font-size: var(--fs-h2);
+}
+
+.display-md {
+  font-size: var(--fs-h3);
+  font-weight: 700;
+  line-height: 1.02;
+}
+
+.display em,
+.display i {
+  font-style: italic;
+  font-weight: 700;
+}
+
+.serif {
+  font-family: var(--font-display);
+}
+
+.sans {
+  font-family: var(--font-sans);
+}
+
+.hand {
+  font-family: var(--font-hand);
+  line-height: 1.1;
+}
+
+.mono {
+  font-family: var(--font-type);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.lede {
+  font-size: clamp(1.05rem, 1.4vw, 1.35rem);
+  line-height: 1.65;
+  max-width: 34em;
+  color: var(--text-dark-soft);
+}
+
+.lede--light {
+  color: var(--text-light-soft);
+}
+
+.caption {
+  font-family: var(--font-type);
+  font-size: var(--fs-caption);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.quote-mark {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  font-size: 1.4em;
+  line-height: 0;
+  color: var(--mustard);
+  vertical-align: -0.28em;
+  margin-right: 0.06em;
+}
+
+/* character-split helpers (GSAP SplitText / manual spans) */
+
+.split-line {
+  display: block;
+  overflow: hidden;
+}
+
+.split-word {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.split-char {
+  display: inline-block;
+  will-change: transform;
+}
+
+/* underline scribble */
+
+.scribble {
+  position: relative;
+  display: inline-block;
+}
+
+.scribble > svg {
+  position: absolute;
+  left: -4%;
+  bottom: -0.22em;
+  width: 108%;
+  height: 0.5em;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.scribble > svg path {
+  fill: none;
+  stroke: var(--wine-bright);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.scribble--mustard > svg path {
+  stroke: var(--mustard);
+}
