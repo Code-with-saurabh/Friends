@@ -101,20 +101,20 @@ export default function Hero({ ready }) {
         <p className="hero__pre mono">Some stories never really end.</p>
         <h1 className="hero__title display display-xl">
           <span className="hero__line">
-            <span className="hero__line-in">How I Met</span>
+            <span className="hero__line-in">The One Where We</span>
           </span>
           <span className="hero__line">
             <span className="hero__line-in">
-              Your{" "}
+              Never{" "}
               <span className="scribble hero__scribble">
-                Mother
+                Grow Up
                 <Scribble variant="circle" color="var(--mustard)" />
               </span>
             </span>
           </span>
         </h1>
         <p className="hero__sub">
-          A scrapbook of legendary nights, city light and the people who made them matter —
+          A scrapbook of friendship, legendary nights and the people who made them matter —
           <em> Bombay, December 2026.</em>
         </p>
       </div>
@@ -122,7 +122,6 @@ export default function Hero({ ready }) {
       <div className="hero__meta">
         <span className="mono hero__meta-item">S01 · E01 — The Intro</span>
         <span className="mono hero__meta-item hero__meta-item--right">196 frames · 5 friends</span>
-        <span className="mono hero__meta-item hero__meta-item--idx">01 / 08</span>
       </div>
 
       <a

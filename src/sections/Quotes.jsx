@@ -1,9 +1,14 @@
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { gsap, useGSAP } from "../animations/gsapConfig";
 import { QUOTES } from "../data/quotes";
 import { byId } from "../data/imageManifest";
 
-const BG_IDS = ["im074", "im092", "im160", "im082", "im186", "im078"];
+const BG_IDS = ["im150", "im074", "im082", "im078", "im012", "im045", "im160", "im079"];
+
+const WASH = {
+  friends: "linear-gradient(180deg, rgba(91,58,142,0.9), rgba(40,22,64,0.94))",
+  himym: "linear-gradient(180deg, rgba(124,29,46,0.88), rgba(76,16,24,0.92))",
+};
 
 export default function Quotes() {
   const rootRef = useRef(null);
@@ -19,6 +24,7 @@ export default function Quotes() {
         gsap.set(items[0], { autoAlpha: 1 });
         gsap.set(bgs, { opacity: 0, scale: 1.12 });
         gsap.set(bgs[0], { opacity: 0.34 });
+        gsap.set(".quotes__wash", { background: WASH[QUOTES[0].show] });
 
         const tl = gsap.timeline({
           scrollTrigger: {
@@ -62,6 +68,17 @@ export default function Quotes() {
               { opacity: 0, scale: 1.12 },
               { opacity: 0.34, scale: 1, duration: 0.7, ease: "power1.out" },
               `${label}-=0.25`
+            );
+            tl.fromTo(
+              ".quotes__wash",
+              { background: WASH[QUOTES[i - 1].show] },
+              {
+                background: WASH[QUOTES[i].show],
+                duration: 0.55,
+                ease: "power1.inOut",
+                immediateRender: false,
+              },
+              `${label}-=0.3`
             );
           }
 
@@ -126,30 +143,40 @@ export default function Quotes() {
         </div>
 
         <header className="quotes__head">
-          <p className="eyebrow">Section 06 — Quotes &amp; dialogue</p>
+          <p className="eyebrow">Section 06 — Quotes &amp; one-liners</p>
           <span className="mono quotes__idx">01</span>
         </header>
 
         <div className="quotes__list">
           {QUOTES.map((q) => (
-            <blockquote className="quotes__item" key={q.text}>
+            <blockquote
+              className={`quotes__item quotes__item--${q.show}`}
+              key={q.text}
+            >
               <p className="quotes__text display">
                 <span className="quote-mark">“</span>
                 {q.text.split(" ").map((w, i) => (
-                  <span className="quotes__word" key={`${w}-${i}`}>
-                    <i>{w}</i>{" "}
-                  </span>
+                  <Fragment key={`${w}-${i}`}>
+                    <span className="quotes__word">
+                      <i>{w}</i>
+                    </span>{" "}
+                  </Fragment>
                 ))}
               </p>
               <footer className="quotes__foot">
-                <cite className="mono">— {q.who}</cite>
+                {q.who && <cite className="mono">— {q.who}</cite>}
+                <span className={`mono quotes__show quotes__show--${q.show}`}>
+                  {q.tag}
+                </span>
                 <span className="hand-note">{q.note}</span>
               </footer>
             </blockquote>
           ))}
         </div>
 
-        <p className="mono quotes__progress">the lines we kept quoting · {QUOTES.length} of them</p>
+        <p className="mono quotes__progress">
+          two shows, one friendship · {QUOTES.length} of them
+        </p>
       </div>
     </section>
   );

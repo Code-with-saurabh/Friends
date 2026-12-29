@@ -81,6 +81,12 @@ await page.screenshot({ path: `${OUT}/06-quotes.png` });
 await page.evaluate(() => window.scrollBy(0, window.innerHeight * 2.4));
 await sleep(1600);
 await page.screenshot({ path: `${OUT}/06b-quotes-mid.png` });
+await page.evaluate(() => window.scrollBy(0, window.innerHeight * 2.6));
+await sleep(1600);
+await page.screenshot({ path: `${OUT}/06c-quotes-late.png` });
+await page.evaluate(() => window.scrollBy(0, window.innerHeight * 2.4));
+await sleep(1600);
+await page.screenshot({ path: `${OUT}/06d-quotes-end.png` });
 
 await jump("exhibit");
 await page.screenshot({ path: `${OUT}/07-exhibit.png` });
@@ -135,7 +141,7 @@ await mob
 await sleep(3000);
 await mob.screenshot({ path: `${OUT}/m1-hero.png` });
 
-for (const id of ["story", "crew", "wall", "exhibit", "finale"]) {
+for (const id of ["story", "crew", "wall", "quotes", "exhibit", "finale"]) {
   await mob.evaluate((id) => {
     const el = document.getElementById(id);
     if (window.__lenis) window.__lenis.scrollTo(el, { immediate: true });

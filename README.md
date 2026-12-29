@@ -1,3 +1,3 @@
 # Friends
 
-A cinematic HIMYM-inspired single-page scrapbook — React + GSAP + Lenis.
+A cinematic FRIENDS × HIMYM friendship scrapbook — React + GSAP + Lenis.

@@ -1097,6 +1097,22 @@
   color: rgba(243, 234, 217, 0.85);
 }
 
+.quotes__show {
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  color: var(--mustard);
+  opacity: 0.9;
+}
+
+.quotes__item--friends .quotes__show,
+.quotes__item--friends cite {
+  color: var(--purple-light);
+}
+
+.quotes__item--friends .quote-mark {
+  color: var(--purple-light);
+}
+
 .quotes__progress {
   position: absolute;
   bottom: clamp(1.2rem, 4vh, 2.4rem);
@@ -1305,11 +1321,11 @@
   position: relative;
   z-index: 2;
   max-width: 64rem;
-  padding: var(--section-y) var(--pad-x);
+  padding: clamp(2.75rem, 8vh, 7rem) var(--pad-x);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(1.6rem, 4vh, 3rem);
+  gap: clamp(1.1rem, 3vh, 3rem);
 }
 
 .finale__eyebrow {
@@ -1317,7 +1333,7 @@
 }
 
 .finale__msg {
-  font-size: clamp(1.85rem, 4.6vw, 4.3rem);
+  font-size: clamp(1.7rem, min(4.6vw, 8vh), 4.3rem);
   line-height: 1.14;
   font-weight: 700;
   letter-spacing: -0.015em;
@@ -1332,11 +1348,11 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: clamp(1rem, 2.5vh, 1.8rem);
+  gap: clamp(0.75rem, 2vh, 1.8rem);
 }
 
 .finale__hand {
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
+  font-size: clamp(1.35rem, min(3vw, 5vh), 2.4rem);
   color: var(--cream);
 }
 
@@ -1380,6 +1396,23 @@
   color: var(--ink);
 }
 
+@media (max-height: 560px) {
+  .finale__content {
+    padding-top: 1.75rem;
+    padding-bottom: 1.75rem;
+    gap: clamp(0.8rem, 2.5vh, 1.6rem);
+  }
+  .finale__msg {
+    font-size: clamp(1.4rem, 6.5vh, 2.4rem);
+  }
+  .finale__hand {
+    font-size: clamp(1.15rem, 4.5vh, 1.7rem);
+  }
+  .finale__top {
+    padding: 0.7em 1.4em;
+  }
+}
+
 /* =========================================================
    RESPONSIVE
    ========================================================= */
@@ -1418,10 +1451,6 @@
   /* --- hero --- */
   .hero__meta {
     flex-wrap: wrap;
-  }
-
-  .hero__meta-item--idx {
-    display: none;
   }
 
   .hero__star {

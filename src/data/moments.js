@@ -11,7 +11,7 @@ export const STORY_BEATS = [
     no: "02",
     kicker: "The city",
     title: "Stone, sea and street light",
-    body: "Arches the size of memory. Tea that costs less than the story you'll tell about it. The city doesn't pose — it just glows.",
+    body: "Arches the size of memory. Tea that costs less than the story you'll tell about it. We didn't tour the city — we adopted it.",
     photos: ["im001", "im092", "im020"],
   },
   {
@@ -19,13 +19,15 @@ export const STORY_BEATS = [
     kicker: "The hours",
     title: "Nothing good happens after 2 A.M.",
     body: "…and nothing good was ever meant to. The best frames were taken when the plan had already failed.",
+    // photos: ["im074", "im017"],
     photos: ["im074", "im078"],
+
   },
   {
     no: "04",
     kicker: "The proof",
     title: "So we kept everything",
-    body: "Every blurry photo is a witness statement. This is the exhibit.",
+    body: "Every blurry photo is a witness statement — five friends, one weekend, zero restraint. This is the exhibit.",
     photos: ["im094", "im099"],
   },
 ];
@@ -62,6 +64,12 @@ export const WALL_NOTES = {
   im182: "garlands waiting for a festival",
   im186: "arms out, city behind",
   im194: "one last local, one last frame",
+  im001: "we got lost in this hall twice",
+  im041: "posed like the hotel was ours",
+  im097: "the dome worth the detour",
+  im037: "the platform before the madness",
+  im069: "the local train, zero personal space",
+  im196: "the doorway seat — best view in Bombay",
 };
 
 /** Legendary moments — asymmetric editorial compositions. */
@@ -69,7 +77,10 @@ export const MOMENTS = [
   {
     id: "m1",
     kind: "feature",
-    photo: "im186",
+    // photo: "im186",
+    // photo: "im008",
+    photo: "im045",
+    // photo: "im020",
     title: "Legend—wait for it—dary",
     body: "Somebody said 'stand normal' and this happened. The city has never looked more like a poster.",
     meta: "Marine Drive · golden hour",
@@ -101,9 +112,10 @@ export const MOMENTS = [
   {
     id: "m5",
     kind: "wide",
-    photo: "im082",
+    // photo: "im082",
+    photo: "im015",
     title: "Everyone, at once",
-    body: "One frame, eight faces, zero coordination. The trip's official portrait.",
+    body: "One frame, four faces, zero coordination — could this BE any more us.",
     meta: "the crowd · shot 04 of 09",
   },
 ];

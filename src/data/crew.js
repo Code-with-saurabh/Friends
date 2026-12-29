@@ -1,7 +1,7 @@
 /**
  * The crew — five archetypes cast from the photo collection.
  * Photos are real frames from the trip; the roles are playful
- * HIMYM-flavoured editorial characters, not real identities.
+ * FRIENDS- and HIMYM-flavoured editorial characters, not real identities.
  */
 export const CREW = [
   {
@@ -17,9 +17,9 @@ export const CREW = [
   {
     key: "heart",
     role: "The Heart",
-    archetype: "Marshall Eriksen energy",
+    archetype: "Monica Geller energy",
     line: "Carries the bags, remembers the dates, laughs the loudest.",
-    note: "big fudge approved",
+    note: "everything has a label",
     quote: "I'm not crying. It's the sea breeze.",
     photos: ["im163", "im113", "im140", "im149"],
     accent: "var(--orange)",
@@ -31,7 +31,7 @@ export const CREW = [
     line: "Keeps the group chat alive and the plan from collapsing.",
     note: "the group needs a mom",
     quote: "Someone has to make sure you all eat.",
-    photos: ["im071", "im070", "im073", "im115"],
+    photos: ["im189", "im070", "im073", "im115"],
     accent: "var(--sage)",
   },
   {
@@ -47,10 +47,10 @@ export const CREW = [
   {
     key: "wildcard",
     role: "The Wildcard",
-    archetype: "Robin Scherbatsky energy",
-    line: "Says yes first, checks the map later. Challenge accepted.",
-    note: "no plan, no problem",
-    quote: "I once shot a gun on a moving train. This trip is tamer.",
+    archetype: "Phoebe Buffay energy",
+    line: "Says yes first, checks the map later. Or never checks at all.",
+    note: "smelly cat approved",
+    quote: "I'm not great at the advice — can I interest you in a comment on a sandwich?",
     photos: ["im051", "im072", "im196", "im165"],
     accent: "var(--mustard)",
   },

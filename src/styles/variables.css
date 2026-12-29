@@ -15,6 +15,9 @@
   --orange: #dd6b33;
   --brown: #5f4430;
   --sage: #7d8471;
+  --purple: #5b3a8e;
+  --purple-deep: #2a1840;
+  --purple-light: #c9b6ef;
 
   /* ---- type colors ---- */
   --text-dark: #17130f;
@@ -46,7 +49,7 @@
   --font-type: "Special Elite", "Courier New", monospace;
 
   /* ---- responsive type ---- */
-  --fs-hero: clamp(3rem, 11vw, 10.5rem);
+  --fs-hero: clamp(2.15rem, 10.5vw, 10rem);
   --fs-h2: clamp(2.4rem, 7vw, 6.5rem);
   --fs-h3: clamp(1.6rem, 3.4vw, 3rem);
   --fs-body: clamp(0.95rem, 1.05vw, 1.125rem);

@@ -129,7 +129,7 @@ export default function Preloader({ onDone }) {
         <div className="preloader__bar">
           <span ref={barRef} />
         </div>
-        <span className="mono preloader__hint">HIMYM · 196 frames · one weekend</span>
+        <span className="mono preloader__hint">Friends · 196 frames · one weekend</span>
       </div>
     </div>
   );

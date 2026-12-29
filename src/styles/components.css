@@ -154,7 +154,22 @@
   font-weight: 900;
   font-size: 1.25rem;
   letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: center;
 }
+
+.ldot {
+  display: inline-block;
+  width: 0.26em;
+  height: 0.26em;
+  border-radius: 50%;
+  margin: 0 0.13em;
+  flex: none;
+}
+
+.ldot--r { background: #d94f3d; }
+.ldot--b { background: #4a7fc1; }
+.ldot--y { background: var(--mustard); }
 
 .nav__logo-sub {
   font-size: 0.58rem;
@@ -194,7 +209,7 @@
 .nav__overlay {
   position: fixed;
   inset: 0;
-  z-index: 150;
+  z-index: 130;
   background: var(--wine-deep);
   color: var(--cream);
   display: flex;

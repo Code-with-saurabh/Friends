@@ -112,7 +112,7 @@ export default function Finale() {
               <Scribble variant="underline" color="var(--mustard)" />
             </span>
           </p>
-          <span className="stamp finale__stamp">HIMYM · Bombay 2026</span>
+          <span className="stamp finale__stamp">Friends · Bombay 2026</span>
           <p className="mono finale__credits">196 frames · 5 friends · 1 weekend · 0 regrets</p>
           <Magnetic strength={0.35}>
             <button className="finale__top mono" onClick={toTop} data-cursor="hover">

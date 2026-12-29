@@ -81,32 +81,38 @@ export default function Nav() {
   };
 
   return (
-    <header className="nav" ref={rootRef}>
-      <a
-        className="nav__logo"
-        href="#intro"
-        onClick={(e) => {
-          e.preventDefault();
-          go("intro");
-        }}
-        data-cursor="hover"
-      >
-        <span className="nav__logo-mark">HIMYM</span>
-        <span className="nav__logo-sub mono">a scrapbook</span>
-      </a>
-
-      <div className="nav__right">
-        <span className="nav__tag mono">Bombay · Dec 2026</span>
-        <button
-          className="nav__toggle mono"
-          onClick={() => setOpen((v) => !v)}
-          aria-expanded={open}
-          aria-label="Open index"
+    <div className="nav-root" ref={rootRef}>
+      <header className="nav">
+        <a
+          className="nav__logo"
+          href="#intro"
+          onClick={(e) => {
+            e.preventDefault();
+            go("intro");
+          }}
           data-cursor="hover"
         >
-          {open ? "Close" : "Index"}
-        </button>
-      </div>
+          <span className="nav__logo-mark">
+            F<i className="ldot ldot--r" />R<i className="ldot ldot--b" />I
+            <i className="ldot ldot--y" />E<i className="ldot ldot--r" />N
+            <i className="ldot ldot--b" />D<i className="ldot ldot--y" />S
+          </span>
+          <span className="nav__logo-sub mono">a scrapbook</span>
+        </a>
+
+        <div className="nav__right">
+          <span className="nav__tag mono">Bombay · Dec 2026</span>
+          <button
+            className="nav__toggle mono"
+            onClick={() => setOpen((v) => !v)}
+            aria-expanded={open}
+            aria-label="Open index"
+            data-cursor="hover"
+          >
+            {open ? "Close" : "Index"}
+          </button>
+        </div>
+      </header>
 
       <div className="nav__overlay" ref={overlayRef} style={{ display: "none" }}>
         <div className="nav__list">
@@ -128,6 +134,6 @@ export default function Nav() {
           <p className="hand nav__preview-note">pick a chapter →</p>
         </div>
       </div>
-    </header>
+    </div>
   );
 }
