@@ -124,7 +124,7 @@ export default function Exhibition() {
           >
             <img
               src={img.src}
-              alt={`${img.cat} frame — ${img.id}`}
+              alt={`${img.cat} moment from the Mumbai trip`}
               loading="lazy"
               decoding="async"
               width={img.w}

@@ -109,7 +109,7 @@ function Lightbox({ list, index, onClose, onNext, onPrev }) {
           key={item}
           ref={imgRef}
           src={item}
-          alt={meta ? `${meta.cat} frame ${meta.id}` : "frame"}
+          alt={meta ? `${meta.cat} moment from the Mumbai trip` : "Mumbai trip scrapbook frame"}
           width={meta?.w}
           height={meta?.h}
         />

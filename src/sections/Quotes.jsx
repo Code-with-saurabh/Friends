@@ -143,7 +143,7 @@ export default function Quotes() {
         </div>
 
         <header className="quotes__head">
-          <p className="eyebrow">Section 06 — Quotes &amp; one-liners</p>
+          <h2 className="eyebrow">Section 06 — Quotes &amp; one-liners</h2>
           <span className="mono quotes__idx">01</span>
         </header>
 

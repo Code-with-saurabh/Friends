@@ -302,6 +302,7 @@ ol {
 .eyebrow {
   font-family: var(--font-type);
   font-size: var(--fs-caption);
+  font-weight: 400;
   letter-spacing: 0.3em;
   text-transform: uppercase;
   display: inline-flex;

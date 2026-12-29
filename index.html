@@ -1,24 +1,181 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#14100d" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta
-      name="description"
-      content="Some stories never really end. A cinematic scrapbook of friendship, legendary nights and the people who made them matter."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Caveat:wght@500;600;700&family=Special+Elite&display=swap"
-      rel="stylesheet"
-    />
-    <title>The One Where We Never Grow Up — A Friendship Scrapbook</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#14100d" />
+
+  <!-- Icons & app -->
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="application-name" content="Friends Scrapbook" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Friends Scrapbook" />
+
+  <!-- Primary SEO -->
+  <title>The One Where We Never Grow Up — A Friendship Scrapbook</title>
+  <meta name="description"
+    content="Cinematic scrapbook of our first Mumbai (Bombay) trip — 196 frames, legendary nights &amp; five friends: Saurabh, Meet, Aayush, Balue &amp; Mitraj. Dec 2026." />
+  <meta name="keywords"
+    content="Mumbai trip scrapbook, Bombay travel scrapbook, friendship photo album, friends trip India, Saurabh, Meet, Aayush, Balue, Mitraj, Mumbai 2026, cinematic scrapbook" />
+  <meta name="author" content="Saurabh, Meet, Aayush, Balue, Mitraj" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://firends-wanzar.netlify.app/" />
+
+  <!-- Geo (Mumbai trip) -->
+  <meta name="geo.region" content="IN-MH" />
+  <meta name="geo.placename" content="Mumbai, India" />
+  <meta name="geo.position" content="19.0760;72.8777" />
+  <meta name="ICBM" content="19.0760, 72.8777" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The One Where We Never Grow Up" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://firends-wanzar.netlify.app/" />
+  <meta property="og:title" content="The One Where We Never Grow Up — Our Mumbai Friendship Scrapbook" />
+  <meta property="og:description"
+    content="Cinematic scrapbook of our first Mumbai (Bombay) trip — 196 frames, legendary nights &amp; five friends: Saurabh, Meet, Aayush, Balue &amp; Mitraj. Dec 2026." />
+  <meta property="og:image" content="https://firends-wanzar.netlify.app/images/img-034.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="900" />
+  <meta property="og:image:alt"
+    content="Night street in Mumbai — the friendship scrapbook of Saurabh, Meet, Aayush, Balue and Mitraj" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The One Where We Never Grow Up — Our Mumbai Friendship Scrapbook" />
+  <meta name="twitter:description"
+    content="Cinematic scrapbook of our first Mumbai (Bombay) trip — 196 frames, legendary nights &amp; five friends: Saurabh, Meet, Aayush, Balue &amp; Mitraj." />
+  <meta name="twitter:image" content="https://firends-wanzar.netlify.app/images/img-034.jpg" />
+  <meta name="twitter:image:alt"
+    content="Night street in Mumbai — the friendship scrapbook of Saurabh, Meet, Aayush, Balue and Mitraj" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600;1,700;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Caveat:wght@500;600;700&family=Special+Elite&display=swap"
+    rel="stylesheet" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://firends-wanzar.netlify.app/#website",
+            "url": "https://firends-wanzar.netlify.app/",
+            "name": "The One Where We Never Grow Up — A Friendship Scrapbook",
+            "description": "Cinematic scrapbook of our first Mumbai (Bombay) trip — 196 frames, legendary nights and five friends: Saurabh, Meet, Aayush, Balue and Mitraj. December 2026.",
+            "inLanguage": "en",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://firends-wanzar.netlify.app/images/img-034.jpg",
+              "width": 1600,
+              "height": 900
+            }
+          },
+          {
+            "@type": "CollectionPage",
+            "@id": "https://firends-wanzar.netlify.app/#scrapbook",
+            "url": "https://firends-wanzar.netlify.app/",
+            "name": "Mumbai Friendship Scrapbook — Saurabh, Meet, Aayush, Balue & Mitraj",
+            "description": "A cinematic single-page scrapbook of a first trip to Mumbai with friends — photos, quotes, legendary nights and memories from December 2026.",
+            "isPartOf": { "@id": "https://firends-wanzar.netlify.app/#website" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://firends-wanzar.netlify.app/images/img-034.jpg",
+              "width": 1600,
+              "height": 900
+            },
+            "about": [
+              { "@id": "https://firends-wanzar.netlify.app/#saurabh" },
+              { "@id": "https://firends-wanzar.netlify.app/#meet" },
+              { "@id": "https://firends-wanzar.netlify.app/#aayush" },
+              { "@id": "https://firends-wanzar.netlify.app/#balue" },
+              { "@id": "https://firends-wanzar.netlify.app/#mitraj" },
+              { "@id": "https://firends-wanzar.netlify.app/#mumbai" }
+            ],
+            "mainEntity": { "@id": "https://firends-wanzar.netlify.app/#mumbai-trip" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://firends-wanzar.netlify.app/#saurabh",
+            "name": "Saurabh",
+            "description": "Friend featured in the Mumbai friendship scrapbook"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://firends-wanzar.netlify.app/#meet",
+            "name": "Meet",
+            "description": "Friend featured in the Mumbai friendship scrapbook"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://firends-wanzar.netlify.app/#aayush",
+            "name": "Aayush",
+            "description": "Friend featured in the Mumbai friendship scrapbook"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://firends-wanzar.netlify.app/#balue",
+            "name": "Balue",
+            "description": "Friend featured in the Mumbai friendship scrapbook"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://firends-wanzar.netlify.app/#mitraj",
+            "name": "Mitraj",
+            "description": "Friend featured in the Mumbai friendship scrapbook"
+          },
+          {
+            "@type": "Place",
+            "@id": "https://firends-wanzar.netlify.app/#mumbai",
+            "name": "Mumbai",
+            "alternateName": "Bombay",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Mumbai",
+              "addressRegion": "Maharashtra",
+              "addressCountry": "IN"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 19.076,
+              "longitude": 72.8777
+            }
+          },
+          {
+            "@type": "Event",
+            "@id": "https://firends-wanzar.netlify.app/#mumbai-trip",
+            "name": "Our First Trip to Mumbai — Saurabh, Meet, Aayush, Balue & Mitraj",
+            "description": "A weekend trip to Mumbai (Bombay) with five friends, documented as a cinematic photo scrapbook.",
+            "startDate": "2026-12",
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": { "@id": "https://firends-wanzar.netlify.app/#mumbai" },
+            "attendee": [
+              { "@id": "https://firends-wanzar.netlify.app/#saurabh" },
+              { "@id": "https://firends-wanzar.netlify.app/#meet" },
+              { "@id": "https://firends-wanzar.netlify.app/#aayush" },
+              { "@id": "https://firends-wanzar.netlify.app/#balue" },
+              { "@id": "https://firends-wanzar.netlify.app/#mitraj" }
+            ],
+            "image": "https://firends-wanzar.netlify.app/images/img-034.jpg"
+          }
+        ]
+      }
+    </script>
+
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>

@@ -89,7 +89,7 @@ export default function Hero({ ready }) {
       <div className="hero__media">
         <img
           src={HERO_IMG}
-          alt="Night street, the trip begins"
+          alt="Night street in Mumbai, the trip begins — friendship scrapbook"
           width="1600"
           height="900"
           fetchpriority="high"

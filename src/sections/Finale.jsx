@@ -99,7 +99,7 @@ export default function Finale() {
       </div>
 
       <div className="finale__content">
-        <p className="eyebrow finale__eyebrow">Section 08 — The final chapter</p>
+        <h2 className="eyebrow finale__eyebrow">Section 08 — The final chapter</h2>
         <p className="finale__msg display">
           Because in the end, it’s the little moments that become the stories we remember.
         </p>

@@ -100,9 +100,9 @@ export default function Crew() {
           The <em>Crew</em>
         </h2>
         <p className="lede lede--light">
-          Five archetypes, one weekend, zero adult supervision — the people who make ordinary days
-          extraordinary. Cast entirely from the photo evidence; click any portrait to open the full
-          reel.
+          Five friends — Saurabh, Meet, Aayush, Balue &amp; Mitraj — one weekend, zero adult
+          supervision, the people who make ordinary days extraordinary. Cast entirely from the photo
+          evidence; click any portrait to open the full reel.
         </p>
         <StarDoodle className="crew__star" />
       </header>

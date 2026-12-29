@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://firends-wanzar.netlify.app/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://firends-wanzar.netlify.app/images/img-034.jpg</image:loc>
+      <image:title>Night street in Mumbai — the trip begins (friendship scrapbook)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://firends-wanzar.netlify.app/images/img-001.jpg</image:loc>
+      <image:title>Heritage hall in Mumbai with friends</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://firends-wanzar.netlify.app/images/img-087.jpg</image:loc>
+      <image:title>Dusk over the Mumbai skyline — the final chapter</image:title>
+    </image:image>
+  </url>
+</urlset>
